@@ -1,0 +1,5 @@
+{
+  "default_watchlist": ["MSFT", "AMD", "INTC", "CRM"],
+  "default_market_symbols": ["AAPL", "MSFT", "NVDA", "GOOGL", "AMZN", "META", "TSLA", "AMD"],
+  "default_index_symbols": ["SPX", "IXIC", "DJI", "BTCUSDT"]
+}
